@@ -12,6 +12,8 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
+const SITE_URL = import.meta.env.VITE_SITE_URL ?? "https://ccx-analyzer.lovable.app";
+
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -91,9 +93,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Deterministic analysis of Claude Code JSONL sessions: prompt structure, token efficiency, tool-use patterns. Self-hostable, BYO AI key.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
+      { property: "og:image", content: `${SITE_URL}/logo.png` },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: `${SITE_URL}/logo.png` },
     ],
     links: [
+      { rel: "icon", href: "/logo.png", type: "image/png" },
       {
         rel: "stylesheet",
         href: appCss,
