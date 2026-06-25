@@ -1,5 +1,7 @@
 # ccx — Claude Code Session Analyzer
 
+**[Live demo → ccx-analyzer.lovable.app](https://ccx-analyzer.lovable.app)**
+
 Lean, free, self-hostable analyzer for [Claude Code](https://docs.anthropic.com/claude/docs/claude-code) session transcripts. Deterministic analytics by default. AI analysis optional (bring your own key). UI, HTTP API, and CLI — all powered by the same engine.
 
 ## What it does
