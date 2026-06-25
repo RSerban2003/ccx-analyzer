@@ -1,0 +1,17 @@
+# ccx — Claude Code Session Analyzer
+
+> Lean, self-hostable analyzer for Claude Code sessions. Drop in a JSONL transcript and get deterministic metrics on prompt structure, token efficiency, and tool-use patterns. Optional AI analysis with your own key. Usable as a UI, HTTP API, or CLI.
+
+ccx parses Claude Code's on-disk JSONL session logs (from `~/.claude/projects/`) and scores them locally in the browser. No accounts, no database, no telemetry. The same engine is exposed via a public HTTP API and a CLI so you can wire it into your own pipelines.
+
+## Pages
+
+- [Home](/): Drop a Claude Code JSONL session in to analyze it. Shows prompt, token, and tool-use scores plus session history.
+- [Docs](/docs): HTTP API reference, CLI usage, and self-host instructions.
+- [Claude Code vs Cursor](/docs/claude-code-vs-cursor): Comparison guide — what Claude Code can do that Cursor can't, including inspectable transcripts and deterministic analysis.
+- [Settings](/settings): Configure an optional OpenAI-compatible API key, model, and base URL for AI-powered qualitative scoring (BYO key).
+
+## Optional
+
+- [Sitemap](/sitemap.xml): XML sitemap of public routes.
+- [Robots](/robots.txt): Crawler rules.
